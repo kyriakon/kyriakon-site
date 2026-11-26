@@ -1,127 +1,85 @@
-# DESIGN.md — kyriakon-site
+# DESIGN.md - kyriakon-site
 
-Design system and visual decisions for the static marketing site. Source of truth is the
-scaffold itself (`index.html`, the written `/hosting/` page and its `index.gmi` mirror,
-the `/press/` and `/kleio/` stubs, `src/input.css`, `assets/favicon.svg`); this document
-records the *why* so changes stay consistent.
+Design system for the static site. The source of truth is the pages and
+`assets/style.css`; this document records the decisions.
 
-## Principles
+## Direction
 
-- **Quiet and liturgical, not corporate.** Warm paper background, serif display type, and
-  a single crimson accent. The Chi-Rho mark carries the brand; no logo lockups, no hero
-  imagery.
-- **Trust through verifiability.** The "Audit us" footer posture is a content commitment,
-  not a decoration — the design keeps it visible on every page without shouting.
-- **Progressive by default.** Plain semantic HTML; the only JavaScript is the dev server's
-  live-reload snippet, injected at serve time and never in committed markup.
+The site is laid out as a broadsheet: traditional typesetting, a service directory, and
+minimal technical ornament. The same layout serves the homepage, the information index, and
+every supporting document. There are no cards, buttons, shadows, gradients, JavaScript, or
+externally fetched assets.
 
-## Brand
+## Tokens
 
-- **Mark**: the Chi-Rho glyph `☧` rendered as a text character — crimson, bold, stretched
-  horizontally with `scale-x-125`. This is used as the header glyph, the sub-page glyph, and
-  the SVG favicon (same fill, same `1.25` horizontal scale). No image asset for the logo.
-- **Name**: "Kyriakon.net" in display serif, semibold, tight tracking.
-- **Voice** (copy, not markup): plain hyphens only, never em-dashes; "gemini" lowercase.
+| Token | Value | Role |
+|---|---|---|
+| `--paper` | `#faf7f2` | Page background |
+| `--ink` | `#1c1a17` | Text, links, rules |
+| `--crimson` | `#7b1e26` | Chi-Rho, section numbers, rubrics, link hover and focus |
+| `--rule-soft` | `#bdb3a8` | Subtle divider |
+| `--serif` | Iowan Old Style, Palatino, Georgia, Times New Roman, serif | All type |
 
-## Color tokens
+## Typography and layout
 
-Defined in `src/input.css` as Tailwind v4 `@theme` CSS variables.
+- Masthead: serif, weight 600, tracking -0.025em, 36 to 58px. The face depends on the visitor's
+  installed fonts. Do not replace the periods with custom glyphs and do not load a web font.
+- Chi-Rho: text glyph `☧`, bold crimson, horizontal scale 1.25. It is decorative and hidden from
+  screen readers.
+- Body: 20px serif, line height 1.48 on the homepage and 1.6 on information pages. It is 18px on
+  small screens.
+- Section heading: 29px bold black, ending in a full stop, 25px on small screens. The two-digit
+  number is 13px monospace, crimson, without a slash or trailing punctuation. Numbers follow
+  document order and are decorative.
+- Links: inherited serif, weight 600, black with an underline. Crimson on hover, visible focus.
+  Consecutive links are separated by whitespace and wrap naturally.
+- Monospace: section numbers, the platform colophon, and literal code only.
+- Main measure: 880px including padding, 36px side padding on desktop and 19px on mobile.
+  The homepage has the illustrated lead; other pages do not.
+- Introduction: the church engraving, a soft vertical divider, a bold lead, and prose. Use
+  `assets/church.png` at 254 by 217 with a transparent background. Do not redraw it.
+- Service directory: two columns with bold labels and regular descriptions, stacking at 580px.
+- Spacing: homepage paragraphs and services use 7px, stacked services 9px, section margins 25px,
+  and standalone content links 22px. Information pages use 1em paragraphs, 1.25em services,
+  2em sections, and 22px standalone links. The homepage body class is `home`; the other pages
+  use `document`.
+- Print: remove navigation and the paper colour.
 
-| Token      | Hex       | Role |
-|------------|-----------|------|
-| `ink`      | `#1c1a17` | Text, borders, icons, primary button fill |
-| `paper`    | `#faf7f2` | Page background |
-| `crimson`  | `#7b1e26` | Brand accent — mark, links, back-arrow |
-| `gold`     | `#b8860b` | Secondary accent — card hover border |
-| `byzantium`| `#702963` | Reserved (defined, currently unused) |
+## Pages
 
-- **Opacity modifiers** do the tonal work: `text-ink/80`, `text-ink/60`, `border-ink/10`,
-  `border-ink/25`, `bg-white/60`. No additional gray scale is defined — restraint is the rule.
-- **Cards** sit on `bg-white/60` over `paper`, with `border-ink/10`; hover raises the border
-  to `gold`.
+- The masthead links to `index.html`. Article titles are headings, not links.
+- Every page has the same navigation: Home, Hosting, Information, Apply. The current page gets a
+  heavier underline and `aria-current="page"`.
+- `information.html` is the reading index. Add new articles there.
+- `apply.html` is a holding page. Applications are not open and no signup endpoint is linked.
+- The footer repeats Information, Apply, and Contact. Contextual links stay within articles.
+- There is no sidebar, sticky header, hamburger, or JavaScript.
 
-## Typography
+## Copy rules
 
-- **Display**: serif stack — `Iowan Old Style`, `Palatino`, `Georgia`, `Times New Roman`, serif.
-  Used for headings, the blockquote, and the mark. Classes: `font-display`, `font-semibold`,
-  `tracking-tight`.
-- **Body**: system sans stack — `system-ui`, `-apple-system`, `Segoe UI`, `Roboto`, sans-serif.
-  Used for all paragraph and label copy. Class: `font-body`.
-- **Scale** (splash page): mark `text-6xl`; H1 `text-4xl` → `sm:text-5xl`; card H2 `text-xl`;
-  body `text-lg` / `text-sm`; blockquote `text-xl italic`.
-- **No web-font loading.** Everything falls back through locally installed faces.
+- Use plain hyphens, not em dashes.
+- Write gemini lowercase in prose.
+- Use "Private email" on the homepage and "zero-access encryption" in explanatory pages. Do not
+  imply end-to-end encryption.
+- Kyriakon Press is coming soon. The homepage labels the service Passwords and describes existing
+  encrypted password-store hosting.
+- Kleio is in early development and not available. Discuss it only in `passwords.html` and other
+  supporting pages, and do not call it recommended or available.
+- Pricing as published: individual £20 per year, own domain £40 per year, and a managed instance
+  by arrangement. The meta proposal asks for £150 per year on the managed instance; that is an
+  open decision, not a reason to change the page.
 
-## Layout
-
-- **Container**: centered `max-w-3xl` on the splash, `max-w-2xl` on sub-pages, `px-6`,
-  generous vertical padding (`py-16` → `sm:py-24`).
-- **Splash**: header → 2-column card grid (`sm:grid-cols-2`, gap `6`) → trust blockquote →
-  footer. The Kleio card spans both columns (`sm:col-span-2`) and is a wider row, not a
-  third grid cell.
-- **Sub-pages**: `/press/` and `/kleio/` are fully centered placeholders: mark, H1, "Still under
-  construction" line, and a `← Back` link, vertically centered with `min-h-screen`. `/hosting/`
-  is a written page instead: a single `max-w-2xl` column of sections under the same mark and H1,
-  with no placeholder line.
-
-## Components
-
-### Card
-`rounded-xl border border-ink/10 bg-white/60 p-6`, full-card `<a>`, hover → `border-gold`.
-Footer row separated by `border-t border-ink/10` with `mt-auto` so both cards in a row
-bottom-align. Icons are inline solid-ink SVGs (`stroke="currentColor"`, `aria-hidden`),
-24×24 viewBox, stroke-width 1.5.
-
-### Kleio card (special case)
-`card-hover` + an absolutely-positioned overlay `<a href="/kleio/" aria-label="Kleio">` for
-the whole-card click, with the two buttons (`View Repository`, `Learn More`) layered `z-10`
-above it. The gold hover border is **suppressed** while hovering the "View Repository" button
-only, via the one piece of custom CSS:
-
-```css
-.card-hover:hover:not(:has(.repo-btn:hover)) { border-color: var(--color-gold); }
-```
-
-"Learn More" has no hover effect; "View Repository" uses `bg-ink` fill.
-
-### Blockquote (trust line)
-`border-l-4 border-ink/25 pl-6`, display serif italic, `max-w-xl` centered.
-
-### Footer
-Full-width `border-t border-ink/10`; left = "**Audit us.**" line, right = envelope icon +
-`hello@kyriakon.net` mailto. Stacks vertically on mobile (`flex-col sm:flex-row`).
-
-## Interaction & state
-
-- **Links**: underlined only where emphasis is needed (footer, back-arrow); hover → `crimson`.
-- **Cards**: `transition` on border color, no lift/shadow.
-- **Buttons**: `View Repository` is solid (`bg-ink` → `hover:bg-ink/90`, `text-paper`);
-  `Learn More` is outlined (`border-ink/20 bg-white`), no hover.
-
-## Accessibility
-
-- Decorative SVGs (icons, the mark) are `aria-hidden="true"`.
-- The Kleio overlay link carries an `aria-label` since it has no text content.
-- Color contrast: `text-ink/60` secondary copy is for non-critical labels; primary copy stays
-  full-strength `ink` on `paper`.
-- Hover is never the only signal for a link — text is present; border change is an enhancement.
-
-## File map
+## Files
 
 | File | Purpose |
-|------|---------|
-| `index.html` | Splash page (header, 3 cards, blockquote, footer) |
-| `hosting/` | Hosting page, HTML + gemini mirror (`index.gmi`) |
-| `press/`, `kleio/index.html` | Under-construction stubs, shared layout |
-| `src/input.css` | Tailwind entry — `@theme` tokens + one custom rule |
-| `assets/main.css` | Compiled output, committed |
-| `assets/favicon.svg` / `favicon.png` | Chi-Rho mark, SVG + PNG fallback |
-| `build.sh` | Compiles Tailwind via standalone CLI |
-| `dev.ts` | Dev server + rebuild + live reload |
-
-## Style rules (non-negotiable)
-
-- No em-dashes anywhere; plain hyphens.
-- "gemini" lowercase in card copy.
-- Card icons are solid-ink, 24×24, stroke-width 1.5, `aria-hidden`.
-- Shared vocabulary from `../kyriakon/docs/CONTEXT.md`: "shell-less user", "audit us",
-  "zero-access mail", "recovery phrase". Never "encrypted at rest" or "end-to-end" for mail.
+|---|---|
+| `index.html` | Homepage |
+| `hosting.html` | Hosting and membership |
+| `information.html` | Reading index |
+| `apply.html` | Application holding page |
+| `correspondence.html`, `publishing.html`, `passwords.html` | Service pages |
+| `philosophy.html`, `security.html` | Principles and limits |
+| `assets/style.css` | The only stylesheet |
+| `assets/church.png` | Homepage engraving |
+| `assets/favicon.svg`, `assets/favicon.png` | Favicon |
+| `hosting/index.gmi`, `index.gmi` | Gemini capsule pages, unchanged for now |

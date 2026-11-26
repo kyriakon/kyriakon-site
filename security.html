@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Security and its limits. | Kyriakon.net</title>
+<link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+<link rel="icon" type="image/png" href="assets/favicon.png">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body class="document"><main>
+<header><a class="brand" href="index.html" aria-label="Kyriakon.net home"><span class="mark" aria-hidden="true">☧</span><div class="brand-copy"><span class="site-title">Kyriakon.net</span><span class="tagline">Principled hosting, run by Orthodox Christians.</span></div></a></header>
+<nav aria-label="Main navigation"><a href="index.html">Home</a> <a href="hosting.html">Hosting</a> <a href="information.html">Information</a> <a href="apply.html">Apply</a></nav>
+<article>
+<div class="page-intro"><h1>Security and its limits.</h1><p>The purpose of our security design is to reduce the trust required of a hosting provider, not to pretend that trust can be abolished.</p></div>
+<section id="what-the-design-protects"><h2><span class="num" aria-hidden="true">01</span>What the design protects.</h2>
+<div class="section-body">
+<p>Stored member mail is encrypted with member-held keys. A copy of the mailbox alone does not supply the private key required to decrypt its protected contents. Password-store files are encrypted on the member&#x27;s device before being committed to Git.</p>
+</div></section>
+<section id="where-protection-ends"><h2><span class="num" aria-hidden="true">02</span>Where protection ends.</h2>
+<div class="section-body">
+<ul><li>Email addresses, delivery times and message sizes remain visible to the mail infrastructure.</li><li>Ordinary mail can be read during delivery before mailbox encryption. Queue encryption does not protect against an operator who can access the running system.</li><li>The application key mailbox is a separate exception to encrypted member storage.</li><li>An operator forced to alter the delivery software could intercept future mail or substitute public keys. Published keys help make substitutions discoverable; they do not prevent them.</li><li>A later compromise of a member&#x27;s private key can expose previously collected ciphertext.</li></ul>
+<p>The recipient&#x27;s own copy of correspondence is outside our control. A compromised member device is likewise not protected by the server&#x27;s storage design.</p>
+</div></section>
+<section id="records-and-infrastructure"><h2><span class="num" aria-hidden="true">03</span>Records and infrastructure.</h2>
+<div class="section-body">
+<p>The documented retention policy bounds ordinary identifiable service logs to approximately seven days; this is not a no-logs service. Anti-spam greylisting maintains separate records with different lifetimes.</p>
+<p>The infrastructure is hosted on a Hetzner virtual machine in Germany, with backups at the same provider. The underlying hypervisor is outside our control. Encryption cannot guarantee service availability, prevent a domain takedown or make the operator immune to legal demands.</p>
+</div></section>
+<section id="inspect-the-implementation"><h2><span class="num" aria-hidden="true">04</span>Inspect the implementation.</h2>
+<div class="section-body">
+<p>The infrastructure repository contains the mail storage hook, encryptor, published public keys, server configuration and provisioning code. Our threat model describes the assumptions and the limits, including what an operator can disclose.</p>
+<p class="links"><a href="https://github.com/kyriakon/kyriakon-infra">Infrastructure source</a> <a href="https://github.com/kyriakon/kyriakon-infra/blob/main/docs/threat-model.md">Threat model</a> <a href="https://github.com/kyriakon/kyriakon-infra/blob/main/docs/transparency.md">Transparency</a> <a href="https://github.com/kyriakon/kyriakon-infra/blob/main/docs/refusals.md">Refusals</a> <a href="correspondence.html">Private correspondence</a></p>
+</div></section>
+</article>
+<footer><p class="footer-links"><a href="information.html">Information</a> <a href="apply.html">Apply</a> <a href="mailto:hello@kyriakon.net">Contact</a></p><p class="platform">OpenBSD · HTTPS · gemini · SSH · OpenPGP · Git</p><p>Independent infrastructure. Simple, durable publishing.</p><p class="links"><a href="gemini://kyriakon.net/">Browse via Gemini</a></p></footer>
+</main></body></html>

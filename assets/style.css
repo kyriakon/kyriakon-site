@@ -1,0 +1,308 @@
+/* Kyriakon | Broadsheet. See DESIGN.md for the rendering contract. */
+:root {
+  --leading: 1.6;
+  --paragraph-space: 1em;
+  --section-space: 2em;
+  --service-space: 1.25em;
+  --mobile-service-space: 1.25em;
+  --link-space: 1.25em;
+  --paper: #faf7f2;
+  --ink: #1c1a17;
+  --crimson: #7b1e26;
+  --rule-soft: #bdb3a8;
+  --serif: "Iowan Old Style", Palatino, Georgia, "Times New Roman", serif;
+}
+* {
+  box-sizing: border-box;
+}
+html {
+  background: var(--paper);
+  color: var(--ink);
+}
+body {
+  margin: 0;
+  font: 20px/var(--leading) var(--serif);
+}
+main {
+  max-width: 880px;
+  padding: 42px 36px 32px;
+  margin: auto;
+}
+h1,h2,h3,p,ul,dl,dd {
+  margin: 0;
+}
+header {
+  display: flex;
+  align-items: center;
+  gap: 25px;
+}
+h1, .site-title {
+  font: 600 clamp(36px,6vw,58px)/1.02 var(--serif);
+  letter-spacing: -.025em;
+}
+.mark {
+  font: 700 69px/1 var(--serif);
+  color: var(--crimson);
+  transform: scaleX(1.25);
+  display: inline-block;
+  flex: none;
+}
+.tagline {
+  font-size: 19px;
+  margin-top: 6px;
+}
+a {
+  color: inherit;
+  font-weight: 600;
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: .16em;
+}
+a:hover {
+  color: var(--crimson);
+}
+a:focus-visible {
+  outline: 2px solid var(--crimson);
+  outline-offset: 3px;
+}
+nav a {
+  white-space: nowrap;
+}
+h2 {
+  font-size: 29px;
+  line-height: 1.18;
+  letter-spacing: -.02em;
+}
+.num {
+  color: var(--crimson);
+  font: 400 13px/1.2 ui-monospace,monospace;
+  letter-spacing: .06em;
+}
+section {
+  scroll-margin-top: 20px;
+}
+section p+p {
+  margin-top: var(--paragraph-space);
+}
+section p.links {
+  margin-top: var(--link-space);
+}
+.soon {
+  color: var(--crimson);
+  font-style: italic;
+}
+ul {
+  padding-left: 1.15em;
+}
+li {
+  padding-left: .15em;
+}
+footer {
+  border-top: 1px solid var(--ink);
+  margin-top: 30px;
+  padding-top: 13px;
+  font-size: 15px;
+}
+footer p+p {
+  margin-top: 5px;
+}
+.platform {
+  font: 13px/1.5 ui-monospace,monospace;
+  letter-spacing: .015em;
+}
+.church {
+  object-fit: contain;
+  max-width: 100%;
+  height: auto;
+}
+@media (max-width:580px) {
+  body {
+    font-size: 18px;
+  }
+  main {
+    padding: 25px 19px;
+  }
+  header {
+    gap: 15px;
+  }
+  .mark {
+    font-size: 49px;
+  }
+  .tagline {
+    font-size: 16px;
+  }
+  h2 {
+    font-size: 25px;
+  }
+}
+@media print {
+  html {
+    background: white;
+  }
+  main {
+    max-width: none;
+    padding: 0;
+  }
+  a {
+    color: inherit;
+  }
+  section {
+    break-inside: avoid;
+  }
+  nav {
+    display: none;
+  }
+}
+nav {
+  display: flex;
+  gap: 8px 26px;
+  flex-wrap: wrap;
+  font-size: 18px;
+  padding: 18px 0 12px;
+  border-bottom: 1px solid var(--ink);
+}
+.intro {
+  display: grid;
+  grid-template-columns: 174px 1fr;
+  gap: 25px;
+  align-items: center;
+  padding: 22px 0 24px;
+  border-bottom: 1px solid var(--ink);
+}
+.intro .church {
+  width: 174px;
+}
+.intro div {
+  border-left: 1px solid var(--rule-soft);
+  padding-left: 25px;
+}
+.intro strong {
+  display: block;
+  font-size: 28px;
+  line-height: 1.18;
+  margin-bottom: 8px;
+  letter-spacing: -.015em;
+}
+.intro p {
+  font-size: 20px;
+}
+section {
+  margin: var(--section-space) 0;
+}
+h2 {
+  display: flex;
+  align-items: baseline;
+  gap: 20px;
+}
+.num {
+  width: 26px;
+  flex: none;
+}
+.section-body {
+  margin: 9px 0 0 46px;
+}
+.services {
+  display: grid;
+  grid-template-columns: 178px minmax(0,1fr);
+  gap: var(--service-space) 16px;
+  align-items: baseline;
+}
+.services dt {
+  font-weight: 600;
+}
+.links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px 30px;
+  margin-top: var(--link-space);
+}
+#contact .links {
+  margin-top: 0;
+}
+@media (max-width:580px) {
+  nav {
+    gap: 5px 16px;
+    font-size: 16px;
+  }
+  .intro {
+    grid-template-columns: 90px 1fr;
+    gap: 12px;
+    padding: 18px 0;
+  }
+  .intro div {
+    padding-left: 13px;
+  }
+  .intro strong {
+    font-size: 22px;
+  }
+  .intro p {
+    font-size: 18px;
+  }
+  .intro .church {
+    width: 90px;
+  }
+  .section-body {
+    margin-left: 31px;
+  }
+  h2 {
+    gap: 8px;
+  }
+  .num {
+    width: 23px;
+  }
+  .services {
+    display: block;
+  }
+  .services dd {
+    margin-bottom: var(--mobile-service-space);
+  }
+}
+
+/* Gemtext primitives and narrow-screen safeguards. */
+a { overflow-wrap: anywhere; }
+nav a { white-space: normal; }
+
+h3 { font-size: 1.15em; margin-top: var(--paragraph-space); }
+blockquote { border-left: 2px solid var(--crimson); margin: 1em 0; padding-left: 1em; }
+pre { overflow-x: auto; padding: .75em; border: 1px solid var(--rule-soft); font: .8em/1.5 ui-monospace, monospace; }
+@media (max-width: 380px) {
+  h1, .site-title { font-size: 32px; }
+  .mark { font-size: 40px; }
+  .intro { grid-template-columns: 1fr; }
+  .intro .church { width: 110px; margin: auto; }
+  .intro div { border: 0; padding: 0; }
+}
+
+
+/* Shared masthead and document layout. The masthead is a single home link. */
+.brand { display:flex; align-items:center; gap:25px; color:var(--ink); text-decoration:none; min-width:0; }
+.brand-copy { display:block; min-width:0; }
+.site-title, .tagline { display:block; }
+.brand .tagline { font-weight:400; }
+.brand:hover, .brand:active { color: var(--ink); text-decoration: none; }
+nav [aria-current="page"] { text-decoration-thickness:2px; }
+.page-intro { padding:24px 0 22px; border-bottom:1px solid var(--ink); }
+.page-intro h1 { font-size:36px; margin-bottom:12px; }
+.page-intro p+p { margin-top:var(--paragraph-space); }
+.section-body > p + ul, .section-body > ul + p, .section-body > dl + p { margin-top:var(--paragraph-space); }
+.section-body > .links + p:not(.links) { margin-top:var(--paragraph-space); }
+.footer-links { display:flex; flex-wrap:wrap; gap:6px 26px; margin-bottom:12px; }
+@media(max-width:580px) {
+  .brand { gap:15px; }
+  .page-intro h1 { font-size:30px; }
+}
+@media print { .footer-links { display:none; } }
+
+/* Compact service overview: original Broadsheet rhythm. */
+body.home {
+  --leading: 1.48;
+  --paragraph-space: 7px;
+  --section-space: 25px;
+  --service-space: 7px;
+  --mobile-service-space: 9px;
+  --link-space: 16px;
+}
+
+/* Standalone links within page content; leave contact and navigation alone. */
+article .section-body > p.links { margin-top: 22px; }
+article #contact .section-body > p.links { margin-top: 0; }
