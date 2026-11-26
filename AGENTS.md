@@ -11,20 +11,32 @@ rather than guessing at proposal content.
 
 ## Build & test
 
-- Static site, Tailwind CSS via the **standalone CLI** (no Node/`package.json`). Build:
-  `./build.sh`; compiled CSS is committed so GitHub Pages serves without a build.
-- Dev server: `bun dev.ts` — serves at `http://localhost:8017`, rebuilds Tailwind on
-  `src/input.css` change, and live-reloads the browser.
-- The site promotes Kleio as the recommended password manager for `pass` repos hosted on
-kyriakon.net (proposal §3, §7) — a copy/content requirement that must stay accurate against the live
-offering.
+- The site is plain static HTML with one stylesheet, `assets/style.css`. There is no build step,
+  no Node, and no Tailwind.
+- Preview it with `python3 -m http.server 8017` from the repo root, then open
+  `http://localhost:8017`.
+- The repo root is the document root on the live box, so every tracked file is publicly served.
+  Keep private material out of the repo.
+- The live site is served by OpenBSD `httpd` from a git checkout at
+  `/home/www/kyriakon.net/www`. A push does not deploy it; the operator runs `git pull` in that
+  checkout by hand.
 
 ## Code style
 
-- **No secrets, ever, in any tracked file** — no API tokens, no analytics keys. Use
+- **No secrets, ever, in any tracked file.** No API tokens, no analytics keys. Use
   `example.invalid` for any sample domain.
 - Keep copy consistent with the meta repo's shared vocabulary (`../kyriakon/docs/CONTEXT.md`): say
   "shell-less user", not "shell user" or "pubnix user".
+
+## Copy accuracy
+
+- Kleio is in early development and not available. The HTML site describes existing
+  pass-compatible Git hosting and introduces Kleio on `passwords.html`. Do not describe Kleio as
+  the recommended password manager until it ships. The meta proposal still says the site should
+  recommend it (§3, §7), so that part of the proposal needs a separate edit.
+- The site shows individual hosting at £20 per year, an own domain at £40 per year, and a managed
+  instance by arrangement. The meta proposal says to list the managed instance at £150 per year
+  (§2, §7). Do not change either wording without an explicit decision.
 
 ## Agent skills
 
