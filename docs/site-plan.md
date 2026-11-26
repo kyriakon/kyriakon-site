@@ -19,8 +19,8 @@ Status: prelaunch site, live on the OpenBSD box.
   `/home/www/kyriakon.net/www`, a git checkout of this repo. `/press/` and `/kleio/` already
   redirect to their subdomains. `/hosting/` redirects to `/hosting.html` after the
   `kyriakon-infra` change lands.
-- Gemini: `index.gmi` and `hosting/index.gmi` remain from the previous site. The HTML change does
-  not regenerate them.
+- Gemini: `index.gmi` is deleted. `hosting/index.gmi` remains from the previous site, and the
+  HTML change does not regenerate it.
 
 ## Deploy
 
@@ -35,6 +35,8 @@ Status: prelaunch site, live on the OpenBSD box.
   not available. The proposal needs an edit.
 - The meta proposal says the managed instance is listed at £150 per year (§2, §7). The site says
   "by arrangement". Decide which wording is authoritative.
+- The homepage footer links to the gemini capsule root, and `index.gmi` is deleted. Restore the
+  capsule page or remove the link.
 
 ## History
 

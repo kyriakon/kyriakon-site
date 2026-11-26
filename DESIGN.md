@@ -48,8 +48,8 @@ externally fetched assets.
 ## Pages
 
 - The masthead links to `index.html`. Article titles are headings, not links.
-- Every page has the same navigation: Home, Hosting, Information, Apply. The current page gets a
-  heavier underline and `aria-current="page"`.
+- Every page has the same navigation: Home, Hosting, Information, Apply. The current page carries
+  `aria-current="page"` for assistive technology and looks the same as the other links.
 - `information.html` is the reading index. Add new articles there.
 - `apply.html` is a holding page. Applications are not open and no signup endpoint is linked.
 - The footer repeats Information, Apply, and Contact. Contextual links stay within articles.
@@ -82,4 +82,4 @@ externally fetched assets.
 | `assets/style.css` | The only stylesheet |
 | `assets/church.png` | Homepage engraving |
 | `assets/favicon.svg`, `assets/favicon.png` | Favicon |
-| `hosting/index.gmi`, `index.gmi` | Gemini capsule pages, unchanged for now |
+| `hosting/index.gmi` | Gemini capsule copy of the old hosting page |

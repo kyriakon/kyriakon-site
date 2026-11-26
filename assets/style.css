@@ -280,7 +280,6 @@ pre { overflow-x: auto; padding: .75em; border: 1px solid var(--rule-soft); font
 .site-title, .tagline { display:block; }
 .brand .tagline { font-weight:400; }
 .brand:hover, .brand:active { color: var(--ink); text-decoration: none; }
-nav [aria-current="page"] { text-decoration-thickness:2px; }
 .page-intro { padding:24px 0 22px; border-bottom:1px solid var(--ink); }
 .page-intro h1 { font-size:36px; margin-bottom:12px; }
 .page-intro p+p { margin-top:var(--paragraph-space); }

@@ -22,8 +22,8 @@ The live site is served by OpenBSD `httpd` from `/home/www/kyriakon.net/www`, wh
 checkout of this repo. Push to `main`, then run `git pull` in that checkout on the box. Every
 tracked file is served, so keep private material out of the repo.
 
-The repo also holds `index.gmi` and `hosting/index.gmi`, which the Gemini capsule serves from a
-second checkout. The HTML change does not regenerate them.
+The repo also holds `hosting/index.gmi`, which the gemini capsule serves from a second checkout.
+The root capsule page `index.gmi` is deleted, so the capsule root has no index.
 
 ## Layout
 
@@ -33,7 +33,6 @@ assets/style.css      the only stylesheet
 assets/church.png     homepage engraving
 assets/favicon.*      favicon
 hosting/index.gmi     capsule copy of the old hosting page
-index.gmi             capsule homepage
 docs/site-plan.md     decisions and deployment notes
 DESIGN.md             design system
 ```
