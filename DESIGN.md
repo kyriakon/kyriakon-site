@@ -27,7 +27,8 @@ externally fetched assets.
 - Chi-Rho: text glyph `☧`, bold crimson, horizontal scale 1.25. It is decorative and hidden from
   screen readers.
 - Body: 20px serif, line height 1.48 on the homepage and 1.6 on information pages. It is 18px on
-  small screens.
+  small screens. The masthead and navigation use 1.6 on every page, so the header does not shift
+  between pages.
 - Section heading: 29px bold black, ending in a full stop, 25px on small screens. The two-digit
   number is 13px monospace, crimson, without a slash or trailing punctuation. Numbers follow
   document order and are decorative.

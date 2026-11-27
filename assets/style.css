@@ -49,6 +49,7 @@ h1, .site-title {
 }
 .tagline {
   font-size: 19px;
+  line-height: 1.6;
   margin-top: 6px;
 }
 a {
@@ -158,6 +159,7 @@ nav {
   gap: 8px 26px;
   flex-wrap: wrap;
   font-size: 18px;
+  line-height: 1.6;
   padding: 18px 0 12px;
   border-bottom: 1px solid var(--ink);
 }
