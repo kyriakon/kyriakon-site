@@ -6,7 +6,7 @@ Status: prelaunch site, live on the OpenBSD box.
 
 - The site is plain HTML and one stylesheet, `assets/style.css`. There is no build step, no Node,
   and no Tailwind. This replaced the Tailwind splash page and its card layout.
-- Pages: `index.html`, `hosting.html`, `information.html`, `apply.html`,
+- Pages: `index.html`, `hosting.html`, `reference.html`, `apply.html`,
   `correspondence.html`, `publishing.html`, `passwords.html`, `philosophy.html`, and
   `security.html`.
 - Brand: the Chi-Rho `☧` as a text glyph, crimson, bold, scaled 1.25 on the x axis. The favicon

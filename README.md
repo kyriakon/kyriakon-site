@@ -7,7 +7,7 @@ The site is plain HTML and one stylesheet. There is no build step and no framewo
 
 ## Pages
 
-`index.html` is the homepage. The other pages are `hosting.html`, `information.html`,
+`index.html` is the homepage. The other pages are `hosting.html`, `reference.html`,
 `apply.html`, `correspondence.html`, `publishing.html`, `passwords.html`, `philosophy.html`,
 and `security.html`.
 

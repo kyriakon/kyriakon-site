@@ -51,7 +51,7 @@ externally fetched assets.
 - The masthead links to `index.html`. Article titles are headings, not links.
 - Every page has the same navigation: Home, Hosting, Reference, Apply. The current page
   carries `aria-current="page"` for assistive technology and looks the same as the other links.
-- `information.html` is the reading index. Add new articles there.
+- `reference.html` is the reading index. Add new articles there.
 - `apply.html` is a holding page. Applications are not open and no signup endpoint is linked.
 - The footer repeats Reference, Apply, and Contact. Contextual links stay within articles.
 - There is no sidebar, sticky header, hamburger, or JavaScript.
@@ -76,7 +76,7 @@ externally fetched assets.
 |---|---|
 | `index.html` | Homepage |
 | `hosting.html` | Hosting and membership |
-| `information.html` | Reading index |
+| `reference.html` | Reading index |
 | `apply.html` | Application holding page |
 | `correspondence.html`, `publishing.html`, `passwords.html` | Service pages |
 | `philosophy.html`, `security.html` | Principles and limits |
