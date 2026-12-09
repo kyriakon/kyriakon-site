@@ -16,6 +16,7 @@ externally fetched assets.
 |---|---|---|
 | `--paper` | `#faf7f2` | Page background |
 | `--ink` | `#1c1a17` | Text, links, rules |
+| `--quote-ink` | `#57514a` | Muted warm ink for constitutional quotations |
 | `--crimson` | `#7b1e26` | Chi-Rho, section numbers, rubrics, link hover and focus |
 | `--rule-soft` | `#bdb3a8` | Subtle divider |
 | `--serif` | Iowan Old Style, Palatino, Georgia, Times New Roman, serif | All type |
@@ -34,8 +35,9 @@ externally fetched assets.
   document order and are decorative.
 - Links: inherited serif, weight 600, black with an underline. Crimson on hover, visible focus.
   Consecutive links are separated by whitespace and wrap naturally.
-- Constitutional objects: regular-weight italic serif text (weight 400) with the existing thin
-  crimson quotation rule. Keep explanatory paragraphs upright and regular weight; no new colour or font.
+- Constitutional objects: regular-weight italic serif text (weight 400), muted warm ink
+  (`--quote-ink`) and the existing thin crimson quotation rule. Keep explanatory paragraphs
+  upright and regular weight in the main ink colour.
 - Monospace: section numbers, the platform colophon, and literal code only.
 - Main measure: 880px including padding, 36px side padding on desktop and 19px on mobile.
   The homepage has the illustrated lead; other pages do not.

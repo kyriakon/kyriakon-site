@@ -8,6 +8,7 @@
   --link-space: 1.25em;
   --paper: #faf7f2;
   --ink: #1c1a17;
+  --quote-ink: #57514a;
   --crimson: #7b1e26;
   --rule-soft: #bdb3a8;
   --serif: "Iowan Old Style", Palatino, Georgia, "Times New Roman", serif;
@@ -266,7 +267,7 @@ nav a { white-space: normal; }
 
 h3 { font-size: 1.15em; margin-top: var(--paragraph-space); }
 blockquote { border-left: 2px solid var(--crimson); margin: 1em 0; padding-left: 1em; }
-blockquote.charitable-object { font-weight: 400; font-style: italic; }
+blockquote.charitable-object { color: var(--quote-ink); font-weight: 400; font-style: italic; }
 pre { overflow-x: auto; padding: .75em; border: 1px solid var(--rule-soft); font: .8em/1.5 ui-monospace, monospace; }
 @media (max-width: 380px) {
   h1, .site-title { font-size: 32px; }
