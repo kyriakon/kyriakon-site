@@ -6,7 +6,7 @@ Status: prelaunch site, live on the OpenBSD box.
 
 - The site is plain HTML and one stylesheet, `assets/style.css`. There is no build step, no Node,
   and no Tailwind. This replaced the Tailwind splash page and its card layout.
-- Pages: `index.html`, `hosting.html`, `reference.html`, `apply.html`,
+- Pages: `index.html`, `mission.html`, `hosting.html`, `reference.html`, `apply.html`,
   `correspondence.html`, `publishing.html`, `passwords.html`, `philosophy.html`, and
   `security.html`.
 - Brand: the Chi-Rho `☧` as a text glyph, crimson, bold, scaled 1.25 on the x axis. The favicon
@@ -19,7 +19,8 @@ Status: prelaunch site, live on the OpenBSD box.
   `/home/www/kyriakon.net/www`, a git checkout of this repo. `/press/` and `/kleio/` already
   redirect to their subdomains. `/hosting/` redirects to `/hosting.html` after the
   `kyriakon-infra` change lands.
-- Gemini: `index.gmi` is deleted. `hosting/index.gmi` remains from the previous site, and the
+- Public copy follows the agreed proposed SCIO objects; purpose and governance are explained on Mission, supported membership on Hosting. No charity registration or programme launch is claimed. Review copy against the final constitution and legal release gates before publication.
+- HTML is the current public copy source; Gemini copy is deferred until the website builder integration. `index.gmi` is deleted. `hosting/index.gmi` remains from the previous site, and the
   HTML change does not regenerate it.
 
 ## Deploy
