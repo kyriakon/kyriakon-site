@@ -29,7 +29,20 @@
 <p>You need an email client capable of decrypting OpenPGP messages. There is no browser-based webmail. Searching and organising decrypted messages is the work of your own client rather than the server.</p>
 <p>Keep a safe offline backup of your private key and its recovery material. Resetting an account password does not recover a lost encryption key. If both your key and its backup are lost, we cannot restore your correspondence.</p>
 </div></section>
-<section id="what-privacy-means-here"><h2><span class="num" aria-hidden="true">04</span>What privacy means here.</h2>
+<section id="aliases"><h2><span class="num" aria-hidden="true">04</span>Aliases.</h2>
+<div class="section-body">
+<p>We plan to include up to 20 active aliases with every mailbox, whether it belongs to a Standard or an Organisation account. An alias is an additional address for the same mailbox, with the same storage and encryption key. Use a named address for a particular purpose, or a randomly generated one to avoid giving out your primary address.</p>
+<p>Aliases are intended for sending as well as receiving mail. You will be able to disable individual aliases and replace them. Retired randomly generated addresses will not be reassigned. On the shared kyriakon.net mail domain, additional addresses will be generated or namespaced; on a domain of your own or your dedicated subdomain, you may choose available names and optionally accept mail to unlisted addresses using a catch-all. It will be off by default, with the option to reject individual addresses.</p>
+<p>Aliases help you separate your online identities, but do not make you anonymous. Our design will not automatically publish public keys linking privacy aliases to a primary address.</p>
+<p class="links"><a href="hosting.html#membership">Membership options</a></p>
+</div></section>
+<section id="shared-mailboxes"><h2><span class="num" aria-hidden="true">05</span>Shared correspondence.</h2>
+<div class="section-body">
+<p>For Organisation accounts we plan to support shared mailboxes, with individually authorised readers rather than shared login credentials. Each shared mailbox counts towards the ten-mailbox allowance. A new reader must be unable to decrypt mail received before they were granted access. Removing a reader must prevent access to future messages; it cannot recall copies already retained. Kyriakon must not hold the private decryption keys.</p>
+<p>We also plan to support up to ten receive-only distribution addresses within an organisation. A message sent to such an address will be delivered in separately encrypted copies to the designated mailboxes, not a single shared inbox. Distribution addresses are not public mailing lists or external forwarding services.</p>
+<p>These features are still being designed and are not yet available.</p>
+</div></section>
+<section id="what-privacy-means-here"><h2><span class="num" aria-hidden="true">06</span>What privacy means here.</h2>
 <div class="section-body">
 <p>Ordinary incoming email is not necessarily encrypted by the sender. The delivery system can encounter readable content before it is encrypted, and routing information remains visible. For confidentiality throughout delivery, correspondents must encrypt on their own devices as well.</p>
 <p class="links"><a href="security.html">Security and its limits</a> <a href="https://github.com/kyriakon/kyriakon-infra/blob/main/docs/threat-model.md">Full technical threat model</a> <a href="hosting.html">Hosting and membership</a></p>

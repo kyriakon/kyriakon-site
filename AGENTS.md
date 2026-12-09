@@ -34,9 +34,10 @@ rather than guessing at proposal content.
   pass-compatible Git hosting and introduces Kleio on `passwords.html`. Do not describe Kleio as
   the recommended password manager until it ships. The meta proposal still says the site should
   recommend it (§3, §7), so that part of the proposal needs a separate edit.
-- The site shows individual hosting at £20 per year, an own domain at £40 per year, and a managed
-  instance by arrangement. The meta proposal says to list the managed instance at £150 per year
-  (§2, §7). Do not change either wording without an explicit decision.
+- Operator-approved membership direction (infra #1322/#1331) supersedes older tier pricing:
+  planned Standard account £20/year and Organisation account £40/year; both may use an own
+  domain. Managed private instance by arrangement on Hosting only. Keep new capabilities
+  explicitly planned until verified; see DESIGN.md. Do not change pricing without approval.
 
 ## Agent skills
 

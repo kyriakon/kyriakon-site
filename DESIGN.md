@@ -70,9 +70,19 @@ externally fetched assets.
   encrypted password-store hosting.
 - Kleio is in early development and not available. Discuss it only in `passwords.html` and other
   supporting pages, and do not call it recommended or available.
-- Pricing as published: individual £20 per year, own domain £40 per year, and a managed instance
-  by arrangement. The meta proposal asks for £150 per year on the managed instance; that is an
-  open decision, not a reason to change the page.
+- Planned pricing: Standard account £20 per year, Organisation account £40 per year. Both
+  include a Kyriakon subdomain and the option of one member-owned external domain. Keep the
+  homepage membership section short: two price lines, the domain sentence and the supported
+  membership paragraph. Do not repeat the closed-application notice there.
+- Hosting carries the detailed planned allowances: one personal mailbox or up to ten personal
+  or shared mailboxes, 5 GB and 20 active aliases per mailbox, excluding the primary address.
+  Organisation also includes up to ten internal receive-only distribution addresses, delegated
+  administration and publishing. Managed private instances appear on Hosting only, by arrangement.
+  Supported membership is access to either account, not a third service tier.
+- Clearly mark unimplemented features as planned, preserve the new-mail-only shared-mailbox
+  confidentiality boundary, and do not advertise shared password repositories before Kleio.
+  See the approved membership direction in infrastructure Wayfinder #1322 and release gate #1331;
+  the old cross-repo tier terminology is awaiting reconciliation.
 
 ## Files
 

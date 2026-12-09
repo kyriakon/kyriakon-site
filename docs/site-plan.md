@@ -13,8 +13,11 @@ Status: prelaunch site, live on the OpenBSD box.
   is `assets/favicon.svg`, with `assets/favicon.png` as a fallback.
 - Colour: paper `#faf7f2`, ink `#1c1a17`, crimson `#7b1e26`, soft rule `#bdb3a8`.
 - Type: one serif stack, Iowan Old Style, Palatino, Georgia, Times New Roman. No web fonts.
-- Copy: see `DESIGN.md`. Kleio is early-stage and not available. Pricing is £20, £40, and a
-  managed instance by arrangement.
+- Copy: see `DESIGN.md`. Kleio is early-stage and not available. Operator-approved planned
+  Standard (£20) and Organisation (£40) accounts both include one own domain; aliases are
+  20 active per mailbox. Managed private instance by arrangement on Hosting only. Membership
+  implementation and verification are gated by [#1322](https://github.com/kyriakon/kyriakon-infra/issues/1322)
+  and [#1331](https://github.com/kyriakon/kyriakon-infra/issues/1331).
 - Deployment: the live site is served by OpenBSD `httpd` from
   `/home/www/kyriakon.net/www`, a git checkout of this repo. `/press/` and `/kleio/` already
   redirect to their subdomains. `/hosting/` redirects to `/hosting.html` after the
@@ -34,8 +37,7 @@ Status: prelaunch site, live on the OpenBSD box.
 
 - The meta proposal says the site recommends Kleio (§3, §7). The site does not, because Kleio is
   not available. The proposal needs an edit.
-- The meta proposal says the managed instance is listed at £150 per year (§2, §7). The site says
-  "by arrangement". Decide which wording is authoritative.
+- Reconcile the meta proposal and provisioning specifications with the approved membership direction. The public site retains managed private instances by arrangement, on Hosting only.
 - The homepage footer links to the gemini capsule root, and `index.gmi` is deleted. Restore the
   capsule page or remove the link.
 
