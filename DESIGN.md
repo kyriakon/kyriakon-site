@@ -66,6 +66,13 @@ externally fetched assets.
 - Write gemini lowercase in prose.
 - Use "Private email" on the homepage and "zero-access encryption" in explanatory pages. Do not
   imply end-to-end encryption.
+- Explain member-held keys, pseudonymous applications and endpoint risks in correspondence and
+  security pages. Do not promise absolute anonymity or universal security superiority. Keep
+  stored-mail protection distinct from transit, metadata and endpoint risks. Explain the role
+  of OpenBSD, native services, Rust and modest infrastructure in security and affordability
+  without implying proof of security or verified cost savings. Compare competitors only with
+  dated, verifiable, like-for-like evidence. The £4 per mailbox figure assumes all ten
+  Organisation mailboxes are in use.
 - Kyriakon Press is coming soon. The homepage labels the service Passwords and describes existing
   encrypted password-store hosting.
 - Kleio is in early development and not available. Discuss it only in `passwords.html` and other
