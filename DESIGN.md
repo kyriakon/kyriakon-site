@@ -34,8 +34,8 @@ externally fetched assets.
   document order and are decorative.
 - Links: inherited serif, weight 600, black with an underline. Crimson on hover, visible focus.
   Consecutive links are separated by whitespace and wrap naturally.
-- Constitutional objects: semibold serif text (weight 600) with the existing thin crimson
-  quotation rule. Keep explanatory paragraphs regular weight; no new colour or font.
+- Constitutional objects: regular-weight italic serif text (weight 400) with the existing thin
+  crimson quotation rule. Keep explanatory paragraphs upright and regular weight; no new colour or font.
 - Monospace: section numbers, the platform colophon, and literal code only.
 - Main measure: 880px including padding, 36px side padding on desktop and 19px on mobile.
   The homepage has the illustrated lead; other pages do not.
