@@ -106,3 +106,5 @@ externally fetched assets.
 | `assets/church.png` | Homepage engraving |
 | `assets/favicon.svg`, `assets/favicon.png` | Favicon |
 | `hosting/index.gmi` | Gemini capsule copy of the old hosting page |
+
+- Draft comparison.html and docs/comparative-claims.md: keep page unlinked and outside sitemap pending infra #1340/#1341 and #1261 review, implementation evidence and current price check.
