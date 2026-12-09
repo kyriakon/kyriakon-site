@@ -266,6 +266,7 @@ nav a { white-space: normal; }
 
 h3 { font-size: 1.15em; margin-top: var(--paragraph-space); }
 blockquote { border-left: 2px solid var(--crimson); margin: 1em 0; padding-left: 1em; }
+blockquote.charitable-object { font-weight: 600; }
 pre { overflow-x: auto; padding: .75em; border: 1px solid var(--rule-soft); font: .8em/1.5 ui-monospace, monospace; }
 @media (max-width: 380px) {
   h1, .site-title { font-size: 32px; }
