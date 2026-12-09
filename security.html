@@ -22,6 +22,7 @@
 <div class="section-body">
 <ul><li>Email addresses, delivery times and message sizes remain visible to the mail infrastructure.</li><li>Ordinary mail can be read during delivery before mailbox encryption. Queue encryption does not protect against an operator who can access the running system.</li><li>The application key mailbox is a separate exception to encrypted member storage.</li><li>An operator forced to alter the delivery software could intercept future mail or substitute public keys. Published keys help make substitutions discoverable; they do not prevent them.</li><li>A later compromise of a member&#x27;s private key can expose previously collected ciphertext.</li></ul>
 <p>The recipient&#x27;s own copy of correspondence is outside our control. A compromised member device is likewise not protected by the server&#x27;s storage design.</p>
+<p>Our planned shared mailboxes must preserve zero-access encryption. Newly authorised readers must not be able to decrypt earlier mail, and revocation must prevent decryption of future mail. Neither revocation nor account closure can recall copies or keys already held by a reader. These arrangements require verification before release. Privacy aliases do not conceal routing information from the mail infrastructure.</p>
 </div></section>
 <section id="records-and-infrastructure"><h2><span class="num" aria-hidden="true">03</span>Records and infrastructure.</h2>
 <div class="section-body">

@@ -30,7 +30,7 @@ Status: prelaunch site, live on the OpenBSD box.
 
 1. Deploy the `kyriakon-infra` change that adds the `/hosting/` redirect to `/hosting.html`.
 2. Push this repo to `main`.
-3. On the box, run `git pull` in `/home/www/kyriakon.net/www` and in the Gemini checkout.
+3. On the box, run `git pull --ff-only origin main` in `/home/www/kyriakon.net/www`. Leave the separate Gemini checkout untouched until website builder integration.
 4. Check `/`, `/hosting.html`, and `/hosting/`. The last must return 301 to `/hosting.html`.
 
 ## Open decisions
