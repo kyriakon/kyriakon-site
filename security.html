@@ -22,14 +22,22 @@
 <div class="section-body">
 <ul><li>Email addresses, delivery times and message sizes remain visible to the mail infrastructure.</li><li>Ordinary mail can be read during delivery before mailbox encryption. Queue encryption does not protect against an operator who can access the running system.</li><li>The application key mailbox is a separate exception to encrypted member storage.</li><li>An operator forced to alter the delivery software could intercept future mail or substitute public keys. Published keys help make substitutions discoverable; they do not prevent them.</li><li>A later compromise of a member&#x27;s private key can expose previously collected ciphertext.</li></ul>
 <p>The recipient&#x27;s own copy of correspondence is outside our control. A compromised member device is likewise not protected by the server&#x27;s storage design.</p>
+<p>Our planned shared mailboxes must preserve zero-access encryption. Newly authorised readers must not be able to decrypt earlier mail, and revocation must prevent decryption of future mail. Neither revocation nor account closure can recall copies or keys already held by a reader. These arrangements require verification before release. Privacy aliases do not conceal routing information from the mail infrastructure.</p>
 </div></section>
-<section id="records-and-infrastructure"><h2><span class="num" aria-hidden="true">03</span>Records and infrastructure.</h2>
+<section id="your-own-devices"><h2><span class="num" aria-hidden="true">03</span>Your own devices and keys.</h2>
+<div class="section-body">
+<p>Private correspondence depends on the security of your own devices as well as ours. If a device is lost, stolen, compromised or seized by authorities, anyone who obtains access to its readable mail or private keys may be able to read your correspondence, including previously stored encrypted messages. Encryption on our servers cannot prevent this.</p>
+<p>Use a supported operating system and mail client, install security updates, enable device encryption and use a strong screen-lock credential. Protect your private key with a strong passphrase where supported, and keep a safe encrypted offline backup. Decrypted copies, search indexes, notifications and backups may contain readable correspondence. No configuration guarantees protection against every threat.</p>
+<p>Our application is designed not to routinely require your legal name. That is not a guarantee of anonymity: payment records, network and mail routing information, application details, correspondents and public domain records may identify you.</p>
+</div></section>
+<section id="records-and-infrastructure"><h2><span class="num" aria-hidden="true">04</span>Records and infrastructure.</h2>
 <div class="section-body">
 <p>The documented retention policy bounds ordinary identifiable service logs to approximately seven days; this is not a no-logs service. Anti-spam greylisting maintains separate records with different lifetimes.</p>
 <p>The infrastructure is hosted on a Hetzner virtual machine in Germany, with backups at the same provider. The underlying hypervisor is outside our control. Encryption cannot guarantee service availability, prevent a domain takedown or make the operator immune to legal demands.</p>
 </div></section>
-<section id="inspect-the-implementation"><h2><span class="num" aria-hidden="true">04</span>Inspect the implementation.</h2>
+<section id="inspect-the-implementation"><h2><span class="num" aria-hidden="true">05</span>Inspect the implementation.</h2>
 <div class="section-body">
+<p>OpenBSD is developed with proactive security and correctness as priorities. We use its native facilities, including OpenSMTPD, OpenSSH and httpd, alongside narrowly scoped services. Our Rust components favour memory safety where practical. Keeping the system small and separating privileges where supported reduces unnecessary complexity and makes the configuration easier to audit. These choices reduce risk; they do not prove that our service is invulnerable.</p>
 <p>The infrastructure repository contains the mail storage hook, encryptor, published public keys, server configuration and provisioning code. Our threat model describes the assumptions and the limits, including what an operator can disclose.</p>
 <p class="links"><a href="https://github.com/kyriakon/kyriakon-infra">Infrastructure source</a> <a href="https://github.com/kyriakon/kyriakon-infra/blob/main/docs/threat-model.md">Threat model</a> <a href="https://github.com/kyriakon/kyriakon-infra/blob/main/docs/transparency.md">Transparency</a> <a href="https://github.com/kyriakon/kyriakon-infra/blob/main/docs/refusals.md">Refusals</a> <a href="correspondence.html">Private correspondence</a></p>
 </div></section>

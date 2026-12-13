@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Security, privacy and value. | Kyriakon.net</title>
+<meta name="description" content="How Kyriakon approaches independent keys, private correspondence and affordable membership.">
+<link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+<link rel="icon" type="image/png" href="assets/favicon.png">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body class="document"><main>
+<header><a class="brand" href="index.html" aria-label="Kyriakon.net home"><span class="mark" aria-hidden="true">☧</span><div class="brand-copy"><span class="site-title">Kyriakon.net</span><span class="tagline">Principled technology, built to last.</span></div></a></header>
+<nav aria-label="Main navigation"><a href="index.html">Home</a> <a href="mission.html">Mission</a> <a href="hosting.html">Hosting</a> <a href="reference.html">Reference</a> <a href="apply.html">Apply</a></nav>
+<article>
+<div class="page-intro"><h1>Security, privacy and value.</h1><p>Private correspondence should not be a luxury. We build a small, independent service around the principle that the contents of your mailbox belong to you.</p><p><em>Pre-release comparison. Prices checked 9 December 2026; Kyriakon membership features are planned.</em></p></div>
+<section id="your-keys"><h2><span class="num" aria-hidden="true">01</span>Your keys remain yours.</h2><div class="section-body">
+<p>Kyriakon encrypts stored member correspondence to a public key supplied by you. We do not need a copy of your private key, even an encrypted one. Proton Mail, by contrast, describes storing a password-encrypted private key on its servers. Mailbox.org also supports independently held OpenPGP keys and optional incoming-mail encryption. For Kyriakon, independent key custody is fundamental to the design.</p>
+<p>There are trade-offs. Proton and Tuta provide integrated encrypted mail clients; Tuta also offers hybrid post-quantum encryption and encrypted correspondence with external recipients using a shared password. We are working towards additional protections without abandoning ordinary mail protocols or independent key custody.</p>
+<p>Encryption on receipt protects stored mail, not necessarily the journey to our server. Your devices, keys, readable local copies and your correspondents' copies remain your responsibility.</p>
+<p class="links"><a href="https://proton.me/support/how-is-the-private-key-stored">Proton key storage</a> <a href="https://kb.mailbox.org/en/private/encryption/pgp-overview/">Mailbox.org key custody</a> <a href="https://tuta.com/security">Tuta security</a> <a href="security.html">Security and its limits</a></p>
+</div></section>
+<section id="privacy"><h2><span class="num" aria-hidden="true">02</span>Privacy without unnecessary identification.</h2><div class="section-body">
+<p>Our application is designed to avoid routinely asking for your legal name or religious affiliation. We do not fund the service through advertising or resale of analytics. We intend to offer payment options beyond cards.</p>
+<p>These choices do not guarantee anonymity. Payment, application and routing information can identify you. Ordinary identifiable service logs are designed to be retained for about seven days, with separate anti-spam records. Other providers also offer privacy-preserving registration and payment; Tuta states that it does not ordinarily log IP addresses on login or sending mail.</p>
+<p class="links"><a href="https://tuta.com/support/security">Tuta privacy policy details</a> <a href="apply.html">Applications</a></p></div></section>
+<section id="value"><h2><span class="num" aria-hidden="true">03</span>Private correspondence at a modest price.</h2><div class="section-body">
+<p>Our planned Standard membership is £20 per year. Organisation membership is £40 per year for up to ten mailboxes: £4 per mailbox per year when all ten are used. Both include a place to publish, the option to use your own domain, and private hosting for encrypted password stores.</p>
+<p>For context, the annual equivalent of selected UK-priced mail plans for ten users, before any applicable taxes or additional charges:</p>
+<ul><li>Kyriakon Organisation (planned): £40.</li><li>Zoho Mail Lite (5 GB): £96 (£0.80 per user per month, yearly subscription).</li><li>Google Workspace Business Starter: £708 (£5.90 per user per month, annual commitment).</li></ul>
+<p>These are named plans, not identical bundles or the cheapest offers available. Google includes office and collaboration tools; Zoho's individual Mail Lite costs £9.60 annually. Free mail and lower-priced services also exist, including donation-supported Disroot. Domain registration is not included in Kyriakon membership. Prices can change; check the provider's current terms and taxes. No claim is made to be the cheapest provider.</p>
+<p class="links"><a href="https://www.zoho.com/mail/zohomail-pricing.html?src=zmail">Zoho pricing</a> <a href="https://knowledge.workspace.google.com/admin/billing/compare-flexible-and-annual-fixed-term-payment-plans">Google pricing</a> <a href="https://disroot.org/perks">Disroot</a> <a href="hosting.html#membership">Our membership</a></p></div></section>
+<section id="simplicity"><h2><span class="num" aria-hidden="true">04</span>Security through simplicity.</h2><div class="section-body">
+<p>OpenBSD and its native services form the foundation of Kyriakon. We favour small, established components and memory-safe Rust for our own software where practical. Static websites, ordinary protocols and a modest service scope help keep computing and maintenance demands down. We publish the non-secret infrastructure configuration so our claims can be examined.</p>
+<p>That is a design choice, not a guarantee against every threat. We believe a service should be straightforward enough to understand, affordable enough to use and independent enough to leave.</p>
+<p class="links"><a href="philosophy.html">Principles of hosting</a> <a href="https://github.com/kyriakon/kyriakon-infra">Infrastructure source</a></p></div></section>
+</article>
+<footer><p class="footer-links"><a href="reference.html">Reference</a> <a href="apply.html">Apply</a> <a href="mailto:hello@kyriakon.net">Contact</a></p><p class="platform">OpenBSD · HTTPS · gemini · SSH · OpenPGP · Git</p><p>Independent infrastructure. Simple, durable publishing.</p><p class="links"><a href="gemini://kyriakon.net/">Browse via Gemini</a></p></footer>
+</main></body></html>
